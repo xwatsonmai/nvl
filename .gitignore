@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+.viewer/
+.vscode/
+.idea/
+
+# Logs & env
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.env
+.env.*

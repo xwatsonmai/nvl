@@ -1,0 +1,50 @@
+{
+  "name": "nvl-format",
+  "version": "0.1.0",
+  "description": ".nvl (Novel Format) — 专为小说写作与沉浸阅读设计的开源纯文本文件格式规范、自动角色检测内核与在线工作台（轻阅 Peruse 官方原生支持）",
+  "license": "MIT",
+  "homepage": "https://peruse.cc/zh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xwatsonmai/nvl.git"
+  },
+  "keywords": [
+    "nvl",
+    "novel",
+    "fiction",
+    "creative-writing",
+    "file-format",
+    "fountain",
+    "markdown",
+    "character-detection",
+    "peruse",
+    "codemirror"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/nvl-core/index.ts"
+  },
+  "scripts": {
+    "dev": "vite --port 5180",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5180",
+    "test": "node --experimental-strip-types --test src/nvl-core/__tests__/*.test.ts"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/commands": "^6.8.0",
+    "@codemirror/language": "^6.10.8",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.36.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
