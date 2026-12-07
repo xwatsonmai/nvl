@@ -12,6 +12,8 @@
 - **Clean-manuscript copy (`⌘A` → `⌘C`)**: Write inline plot notes and foreshadowing memos with `// ...`—excluded from word count and automatically stripped when copying to publishing platforms.
 - **AI proofreading & continuity annotation protocol (`nvl-annotations/v1`)**: Quote-anchored (`quote` + optional `lineHint`) typo, line-polish, and plot-continuity marginalia with one-click accept & replace.
 
+![English Fiction Typography & Automatic Character Alias Roster](./docs/images/04-english-roster.png)
+
 ---
 
 > [!TIP]
@@ -25,6 +27,16 @@
 > - Native CLI & MCP server (`peruse mcp`) so Claude Code, Cursor, and Antigravity can push editorial annotations directly onto your page.
 >
 > 👉 **Download Peruse at [https://peruse.cc](https://peruse.cc)**
+
+---
+
+## Visual Highlights
+
+### Cross-Chapter Character Timeline (`⌘ + Click`)
+![Cross-chapter character reference peek](./docs/images/02-character-peek.png)
+
+### AI Proofreading, Line Polish & Plot Marginalia
+![AI annotation floating review card and inline author notes](./docs/images/03-ai-annotations.png)
 
 ---
 
